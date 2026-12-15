@@ -1,0 +1,6 @@
+# dsh-bettbox-proxy bundle patch: insert the fail-closed Bettbox/Mihomo
+# egress plugin into a profile's layer stack. Configure it under `config:`
+# in the profile's own cordis.patch.yml (see README.zh.md).
+- insert:
+    - id: dsh-bettbox-proxy
+      name: 'dsh-bettbox-proxy'

@@ -1,0 +1,93 @@
+{
+  "author": "mokplp",
+  "bugs": {
+    "url": "https://github.com/mokplp/dsh-bettbox-proxy/issues"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "undici": "^7.28.0"
+  },
+  "description": "Force all DeepSeek Harness egress through a Bettbox/Mihomo proxy, fail-closed: embedded Mihomo core or a running Bettbox, with direct-connection, DNS and UDP guards.",
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "exports": {
+    ".": {
+      "default": "./lib/index.js",
+      "types": "./lib/index.d.ts"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./client": {
+      "default": "./client/client.js"
+    }
+  },
+  "files": [
+    "lib",
+    "locale",
+    "client",
+    "docs",
+    "assets/icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "homepage": "https://github.com/mokplp/dsh-bettbox-proxy#readme",
+  "icon": "./assets/icon.svg",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "proxy",
+    "bettbox",
+    "mihomo",
+    "clash",
+    "fail-closed",
+    "egress"
+  ],
+  "license": "MIT",
+  "main": "lib/index.js",
+  "name": "dsh-bettbox-proxy",
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.1 || ^0.2.0-rc.1 || ^0.3.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mokplp/dsh-bettbox-proxy.git"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/guard.js && node --check lib/core.js && node --check lib/config-gen.js && node --test tests/*.test.js",
+    "pack:dry": "npm pack --dry-run",
+    "test": "node --test tests/*.test.js"
+  },
+  "type": "module",
+  "types": "lib/index.d.ts",
+  "version": "0.2.0"
+}

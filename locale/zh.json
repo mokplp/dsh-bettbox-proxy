@@ -1,0 +1,1 @@
+{"meta":{"description":"强制 DeepSeek Harness 的流量经 Bettbox 或内嵌 Mihomo 代理出口，代理不可用时阻断直连而不是降级。","detail":"docs/DETAIL.zh.md","title":"Bettbox 代理出口"}}

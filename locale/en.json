@@ -1,0 +1,1 @@
+{"meta":{"description":"Forces DeepSeek Harness traffic through a Bettbox or embedded Mihomo proxy and blocks direct egress when the proxy is unavailable.","detail":"docs/DETAIL.md","title":"Bettbox proxy egress"}}
