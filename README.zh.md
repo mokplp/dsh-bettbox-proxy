@@ -4,7 +4,7 @@
 
 [English](README.md)
 
-<img src="assets/ui.png" alt="DeepSeek Harness 中的 Bettbox 代理设置面板" width="720">
+<img src="https://raw.githubusercontent.com/mokplp/dsh-bettbox-proxy/main/assets/ui.png" alt="DeepSeek Harness 中的 Bettbox 代理设置面板" width="720">
 
 *设置 → Bettbox 代理：实时状态、节点切换与配置表单（测试环境实截，路径已匿名；中文环境下界面为中文）。*
 

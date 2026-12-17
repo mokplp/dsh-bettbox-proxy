@@ -4,7 +4,7 @@ Force DeepSeek Harness (`dsh`) egress through a Bettbox/Mihomo proxy — and onl
 
 [中文说明](README.zh.md)
 
-<img src="assets/ui.png" alt="Bettbox Proxy settings panel in DeepSeek Harness" width="720">
+<img src="https://raw.githubusercontent.com/mokplp/dsh-bettbox-proxy/main/assets/ui.png" alt="Bettbox Proxy settings panel in DeepSeek Harness" width="720">
 
 *Settings → Bettbox Proxy: live status, node switching and configuration (screenshot from a test install, paths anonymized).*
 
